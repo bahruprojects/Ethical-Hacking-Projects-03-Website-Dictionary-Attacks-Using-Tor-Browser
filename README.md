@@ -97,7 +97,7 @@ python -c "import requests, colorama; print('Dependencies installed successfully
 2. **Run the script**:
 
 ```bash
-python ctf_bruteforce.py
+python Dictionary-Attacks.py
 ```
 
 3. **Follow the interactive prompts**:
@@ -111,7 +111,7 @@ python ctf_bruteforce.py
 
 ```bash
 # 1. Start the tool
-python ctf_bruteforce.py
+python Dictionary-Attacks.py
 
 # 2. Enter target URL when prompted
 [?] Masukkan URL Target CTF: http://192.168.1.100:8080/login
@@ -188,7 +188,7 @@ timeout=10,  # Change to desired timeout in seconds
 ```
 ctf-dictionary-attack/
 │
-├── ctf_bruteforce.py          # Main script
+├── Dictionary-Attacks.py          # Main script
 ├── requirements.txt           # Python dependencies
 ├── README.md                  # This file
 ├── LICENSE                    # MIT License
