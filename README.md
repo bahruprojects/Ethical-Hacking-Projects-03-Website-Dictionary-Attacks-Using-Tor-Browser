@@ -1,4 +1,4 @@
-# 🔐 Ethical-Hacking-Projects-03-Website-Dictionary-Attacks-Using-Tor-Browser (CTF Dictionary Attack Tool)
+# 🔐 Ethical-Hacking-Projects-03-Website-Dictionary-Attacks (CTF Dictionary Attack Tool)
 
 [![Python Version](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
